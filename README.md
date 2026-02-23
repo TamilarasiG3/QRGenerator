@@ -3,7 +3,7 @@
 A simple and responsive QR Code Generator built using HTML, CSS, and JavaScript.
 This web app allows users to generate QR codes instantly for any text or URL.
 
-# 🚀 Features
+## 🚀 Features
 
 Generate QR codes for:
 
@@ -19,7 +19,7 @@ No external libraries required
 
 Works on all modern browsers
 
-# 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 HTML5 – Structure
 
@@ -29,7 +29,7 @@ JavaScript – Logic
 
 QR Server API – QR generation
 
-# 📂 Project Structure
+## 📂 Project Structure
 QR-Code-Generator/
 │
 ├── index.html
@@ -37,12 +37,12 @@ QR-Code-Generator/
 ├── script.js
 └── README.md
 
-# 📸 Demo
+## 📸 Demo
 
 Enter any text or URL in the input box and click Generate QR.
 The QR code will be displayed instantly.
 
-# ⚙️ How It Works
+## ⚙️ How It Works
 
 User enters text or a URL
 
@@ -50,13 +50,13 @@ JavaScript sends data to the QR API
 
 QR image is generated and displayed dynamically
 
-# 🧩 Sample Code Snippet
+## 🧩 Sample Code Snippet
 function generateQR() {
   qrimage.src =
     "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=" + qrtext.value;
 }
 
-# ▶️ How to Run the Project
+## ▶️ How to Run the Project
 
 Clone the repository
 
@@ -67,7 +67,7 @@ Open index.html in any browser
 
 Start generating QR codes 🎉
 
-# 📌 Use Cases
+## 📌 Use Cases
 
 Sharing website links
 
@@ -79,7 +79,7 @@ Portfolio links
 
 Payment links
 
-# 🌟 Future Enhancements
+## 🌟 Future Enhancements
 
 Download QR code button
 
@@ -89,7 +89,7 @@ QR for Wi-Fi & contact cards
 
 Dark mode
 
-# 🙌 Author
+## 🙌 Author
 
-# Tamilarasi G
-# 📧 Feel free to connect and contribute!
+## Tamilarasi G
+## 📧 Feel free to connect and contribute!
